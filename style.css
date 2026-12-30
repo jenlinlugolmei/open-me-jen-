@@ -222,3 +222,10 @@ memory-item {
     padding: 11px 18px !important;
     font-size: 14px !important;
 }
+/* Dark Pink Button Text */
+
+button,
+.welcome button,
+.back-btn {
+    color: #b0004b !important;
+}
