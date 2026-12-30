@@ -306,11 +306,18 @@ button {
     font-weight: 600;
     letter-spacing: 0.3px;
 }
+/* Decorative frame around New Year message */
+
 .photo-frame {
     background-image: url("./frame.jpeg") !important;
     background-size: 100% 100% !important;
-    background-repeat: no-repeat !important;
     background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    background-color: transparent !important;
     border: none !important;
     box-shadow: none !important;
+    border-radius: 0 !important;
+
+    padding: 55px 35px !important;
 }
