@@ -229,3 +229,59 @@ a.back-btn,
     color: #C2185B !important;
     -webkit-text-fill-color: #C2185B !important;
 }
+/* Phone Full-Screen Layout */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        min-height: 100vh;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 0;
+        gap: 5px;
+    }
+
+    .pikachu-image {
+        width: 38vw !important;
+        max-width: 150px !important;
+        margin: 0 auto !important;
+    }
+
+    .pikachu-text {
+        text-align: center;
+        font-size: 17px;
+        margin: 0 auto 5px;
+    }
+
+    .welcome {
+        width: 90% !important;
+        max-width: 350px !important;
+        padding: 12px 15px !important;
+        margin: 5px auto !important;
+        transform: none !important;
+    }
+
+    .welcome .pikachu img {
+        width: 75px !important;
+    }
+
+    .welcome h1 {
+        font-size: 24px !important;
+    }
+
+    .welcome h2 {
+        font-size: 19px !important;
+    }
+
+    .welcome p {
+        font-size: 15px !important;
+        line-height: 1.5 !important;
+    }
+
+    .welcome button {
+        font-size: 15px !important;
+    }
+}
