@@ -7,7 +7,13 @@
 body {
     min-height: 100vh;
     font-family: 'Trebuchet MS', sans-serif;
-    background: linear-gradient(135deg, #fff1a8, #ffcfdf, #d9c5ff);
+
+    background-image: url('./background.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     display: flex;
     justify-content: center;
     align-items: center;
