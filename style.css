@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -284,4 +285,25 @@ a.back-btn,
     .welcome button {
         font-size: 15px !important;
     }
+}
+/* Romantic Website Fonts */
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600;
+}
+
+p {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 400;
+}
+
+button {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600;
+    letter-spacing: 0.3px;
 }
